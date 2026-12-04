@@ -1,0 +1,45 @@
+:root{--bg:#0e1424;--card:#171f36;--card2:#1f2947;--tx:#e8ecf8;--mut:#8f9bb8;--ac:#5b8cff;--ac2:#37d6a3;--red:#ff4d5e}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 system-ui,"Segoe UI",Roboto,sans-serif;background:radial-gradient(1200px 600px at 20% -10%,#1b2a55 0,var(--bg) 60%);color:var(--tx);min-height:100vh}
+header{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;padding:14px 22px}
+.brand{font-size:20px}.brand span{color:var(--mut);font-size:13px;margin-left:8px}
+.hstats{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pill{background:var(--card2);border-radius:99px;padding:4px 12px;font-size:12px;color:var(--mut)}
+select,input,button{font:inherit;color:var(--tx);background:var(--card2);border:1px solid #2c3963;border-radius:10px;padding:8px 12px}
+button{cursor:pointer;transition:.15s}button:hover{background:#2a3769}
+button.primary{background:linear-gradient(135deg,var(--ac),#7b5bff);border:0;font-weight:600}
+main{display:grid;grid-template-columns:minmax(320px,1fr) minmax(360px,1fr);gap:18px;padding:0 22px 30px}
+@media(max-width:980px){main{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid #232e52;border-radius:18px;padding:16px;box-shadow:0 10px 30px #0006}
+#video{width:100%;border-radius:12px;background:#000;display:block}
+#liveBar{display:flex;gap:14px;align-items:center;margin-top:12px}
+#liveLabel{font-size:26px;font-weight:700;color:var(--ac2);min-width:90px}
+.meter{flex:1;height:10px;background:var(--card2);border-radius:9px;overflow:hidden}
+#liveConf{height:100%;width:0;background:linear-gradient(90deg,var(--ac),var(--ac2));transition:width .15s}
+.tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}.tab{border-radius:99px;padding:7px 14px;font-size:13px}
+.tab.active{background:var(--ac);border-color:var(--ac)}
+h3{margin:2px 0 10px}h4{margin:16px 0 6px;color:var(--mut)}small{color:var(--mut)}
+.sentence{font-size:26px;min-height:44px;font-weight:600}
+#inprog{color:var(--ac2);border-bottom:2px dashed var(--ac2);margin-left:4px}#inprog:empty{display:none}
+.trans{background:var(--card2);border-radius:12px;padding:10px 14px;margin:10px 0}#trText{font-size:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chip{background:var(--card2);padding:5px 12px;border-radius:99px;font-size:13px;cursor:pointer;border:1px solid #2c3963}
+.chip.sug{color:var(--ac2)}.chip.on{background:var(--ac);border-color:var(--ac)}.chip .x{color:var(--red);margin-left:8px;font-weight:700}
+.btnrow{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.btnrow input{flex:1;min-width:160px}
+.hint{color:var(--mut);font-size:12.5px}.hidden{display:none!important}
+.warn{background:#3a2d12;color:#ffd27a;padding:8px 12px;border-radius:10px;margin-top:10px;font-size:13px}
+canvas{width:100%;background:#0b1020;border-radius:12px;display:block}
+.cap{text-align:center;font-size:20px;margin:8px 0;color:var(--ac2);min-height:28px}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.form label{display:flex;flex-direction:column;font-size:12.5px;color:var(--mut);gap:4px}
+.form label:nth-child(2),.form label:nth-child(5){grid-column:span 2}
+.bar{height:12px;background:var(--card2);border-radius:9px;overflow:hidden}#recBar{height:100%;width:0;background:var(--red)}
+pre{background:#0b1020;border-radius:10px;padding:10px;max-height:170px;overflow:auto;font-size:12px;color:#9fe3c3;white-space:pre-wrap}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:10px}
+.kpi{background:var(--card2);border-radius:12px;padding:10px}.kpi b{display:block;font-size:24px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:5px 8px;border-bottom:1px solid #26325a}
+#plots img{width:100%;border-radius:10px;margin:6px 0;background:#fff}
+.chk{font-size:12px;color:var(--mut);display:flex;gap:4px;align-items:center}.chk input{padding:0}
+#sos{position:fixed;inset:0;z-index:99;background:rgba(200,0,20,.93);display:flex;align-items:center;justify-content:center;text-align:center;animation:fl .7s infinite alternate}
+#sos h1{font-size:64px;margin:0}#sos p{font-size:30px}
+@keyframes fl{to{background:rgba(110,0,10,.95)}}

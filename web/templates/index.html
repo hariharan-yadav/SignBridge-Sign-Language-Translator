@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SignBridge – Two-way Sign Language Translator</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div id="sos" class="hidden">
+  <div><h1>🚨 EMERGENCY</h1><p id="sosText"></p><button id="sosAck">Dismiss alert</button></div>
+</div>
+
+<header>
+  <div class="brand">🤟 <b>SignBridge</b> <span>Real-time two-way sign language translation</span></div>
+  <div class="hstats">
+    <span class="pill" id="fps">FPS –</span>
+    <span class="pill" id="hands">Hands 0</span>
+    <span class="pill" id="backend">model –</span>
+    <select id="lang" title="Output language">
+      <option value="en">English</option><option value="hi">हिन्दी</option><option value="mr">मराठी</option>
+    </select>
+    <label class="chk"><input type="checkbox" id="auto"> Auto-speak words</label>
+  </div>
+</header>
+
+<main>
+  <section class="left card">
+    <img id="video" src="/video_feed" alt="camera">
+    <div id="liveBar">
+      <div><small>Detected</small><div id="liveLabel">–</div></div>
+      <div class="meter"><div id="liveConf"></div></div>
+      <div id="liveMode" class="pill">idle</div>
+    </div>
+    <div id="camErr" class="warn hidden"></div>
+    <div id="noModel" class="warn hidden">No trained model yet. Open the <b>Teach</b> tab, record a few signs, then press <b>Train</b>.</div>
+    <p class="hint">Hold a sign ~0.7 s to “type” it · hold both open palms for 2 s = 🚨 SOS · gestures named SPACE / DELETE / CLEAR / SPEAK act as controls.</p>
+  </section>
+
+  <section class="right">
+    <nav class="tabs">
+      <button class="tab active" data-t="live">Sign → Text/Speech</button>
+      <button class="tab" data-t="s2s">Speech → Sign</button>
+      <button class="tab" data-t="teach">Teach a Sign</button>
+      <button class="tab" data-t="dash">Dashboard</button>
+    </nav>
+
+    <div class="pane card" id="pane-live">
+      <h3>Sentence</h3>
+      <div class="sentence"><span id="words"></span><span id="inprog"></span><span id="punct"></span></div>
+      <div class="trans"><small id="trLabel">English</small><div id="trText">–</div></div>
+      <div id="sugg" class="chips"></div>
+      <div class="btnrow">
+        <button id="bSpeak" class="primary">🔊 Speak</button>
+        <button id="bSpace">␣ Space</button>
+        <button id="bDel">⌫ Delete</button>
+        <button id="bClear">✖ Clear</button>
+      </div>
+      <p class="hint" id="voiceNote"></p>
+    </div>
+
+    <div class="pane card hidden" id="pane-s2s">
+      <h3>Hearing person → Sign</h3>
+      <p class="hint">Speak or type. Each word is looked up in your sign library and played as an animated hand skeleton. Unknown words are finger-spelled with recorded letters.</p>
+      <div class="btnrow">
+        <input id="s2sText" placeholder="Type e.g. hello thank you…">
+        <button id="bMic">🎤 Speak</button>
+        <button id="bPlay" class="primary">▶ Show signs</button>
+      </div>
+      <canvas id="sk" width="520" height="340"></canvas>
+      <div id="skCap" class="cap">–</div>
+      <div id="skQueue" class="chips"></div>
+    </div>
+
+    <div class="pane card hidden" id="pane-teach">
+      <h3>Teach SignBridge a new sign</h3>
+      <div class="form">
+        <label>Sign name <input id="tLabel" placeholder="A, B, hello, water, SPACE…"></label>
+        <label>Type
+          <select id="tKind"><option value="static">Static (hold a pose – letters, simple words)</option>
+          <option value="dynamic">Dynamic (movement – repeat the gesture)</option></select></label>
+        <label>Hindi (optional) <input id="tHi" placeholder="नमस्ते"></label>
+        <label>Marathi (optional) <input id="tMr" placeholder="नमस्कार"></label>
+        <label>Recording length <input id="tSec" type="range" min="4" max="20" value="8"> <b id="tSecV">8 s</b></label>
+      </div>
+      <div class="btnrow"><button id="bRec" class="primary">● Record</button><button id="bStopRec">Stop</button></div>
+      <div id="recBox" class="hidden"><div class="bar"><div id="recBar"></div></div><div id="recTxt"></div></div>
+      <div id="recMsg" class="hint"></div>
+      <p class="hint">Tips: static → slowly move/tilt your hand a little while recording. Dynamic → repeat the gesture continuously. Two recordings per sign improve accuracy. Reserved names: SPACE, DELETE, CLEAR, SPEAK, SOS, IDLE.</p>
+      <h4>Your sign library</h4>
+      <div id="signList" class="chips"></div>
+      <div class="btnrow"><button id="bTrain" class="primary">⚙ Train model</button></div>
+      <pre id="trainLog"></pre>
+    </div>
+
+    <div class="pane card hidden" id="pane-dash">
+      <h3>Live analytics</h3>
+      <div class="grid3">
+        <div class="kpi"><small>FPS</small><b id="kFps">–</b></div>
+        <div class="kpi"><small>Confidence</small><b id="kConf">–</b></div>
+        <div class="kpi"><small>Signs recognised</small><b id="kCount">0</b></div>
+      </div>
+      <canvas id="trace" width="520" height="110"></canvas>
+      <h4>Recognition history</h4>
+      <table id="hist"><thead><tr><th>Time</th><th>Sign</th><th>Source</th><th>Conf.</th></tr></thead><tbody></tbody></table>
+      <h4>Model quality (validation set)</h4>
+      <div id="metrics" class="hint">Train a model to see accuracy and confusion matrices.</div>
+      <div id="plots"></div>
+    </div>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

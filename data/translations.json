@@ -1,0 +1,477 @@
+{
+ "hello": {
+  "en": "hello",
+  "hi": "नमस्ते",
+  "mr": "नमस्कार"
+ },
+ "hi": {
+  "en": "hi",
+  "hi": "नमस्ते",
+  "mr": "नमस्कार"
+ },
+ "bye": {
+  "en": "bye",
+  "hi": "अलविदा",
+  "mr": "निरोप"
+ },
+ "goodbye": {
+  "en": "goodbye",
+  "hi": "अलविदा",
+  "mr": "निरोप"
+ },
+ "thank you": {
+  "en": "thank you",
+  "hi": "धन्यवाद",
+  "mr": "धन्यवाद"
+ },
+ "thanks": {
+  "en": "thanks",
+  "hi": "धन्यवाद",
+  "mr": "धन्यवाद"
+ },
+ "please": {
+  "en": "please",
+  "hi": "कृपया",
+  "mr": "कृपया"
+ },
+ "sorry": {
+  "en": "sorry",
+  "hi": "माफ़ कीजिए",
+  "mr": "माफ करा"
+ },
+ "yes": {
+  "en": "yes",
+  "hi": "हाँ",
+  "mr": "हो"
+ },
+ "no": {
+  "en": "no",
+  "hi": "नहीं",
+  "mr": "नाही"
+ },
+ "ok": {
+  "en": "ok",
+  "hi": "ठीक है",
+  "mr": "ठीक आहे"
+ },
+ "help": {
+  "en": "help",
+  "hi": "मदद",
+  "mr": "मदत"
+ },
+ "water": {
+  "en": "water",
+  "hi": "पानी",
+  "mr": "पाणी"
+ },
+ "food": {
+  "en": "food",
+  "hi": "खाना",
+  "mr": "जेवण"
+ },
+ "eat": {
+  "en": "eat",
+  "hi": "खाना",
+  "mr": "खाणे"
+ },
+ "drink": {
+  "en": "drink",
+  "hi": "पीना",
+  "mr": "पिणे"
+ },
+ "good": {
+  "en": "good",
+  "hi": "अच्छा",
+  "mr": "चांगला"
+ },
+ "bad": {
+  "en": "bad",
+  "hi": "बुरा",
+  "mr": "वाईट"
+ },
+ "morning": {
+  "en": "morning",
+  "hi": "सुबह",
+  "mr": "सकाळ"
+ },
+ "afternoon": {
+  "en": "afternoon",
+  "hi": "दोपहर",
+  "mr": "दुपार"
+ },
+ "evening": {
+  "en": "evening",
+  "hi": "शाम",
+  "mr": "संध्याकाळ"
+ },
+ "night": {
+  "en": "night",
+  "hi": "रात",
+  "mr": "रात्र"
+ },
+ "good morning": {
+  "en": "good morning",
+  "hi": "शुभ प्रभात",
+  "mr": "शुभ सकाळ"
+ },
+ "good afternoon": {
+  "en": "good afternoon",
+  "hi": "नमस्कार",
+  "mr": "शुभ दुपार"
+ },
+ "good night": {
+  "en": "good night",
+  "hi": "शुभ रात्रि",
+  "mr": "शुभ रात्री"
+ },
+ "how are you": {
+  "en": "how are you",
+  "hi": "आप कैसे हैं",
+  "mr": "तुम्ही कसे आहात"
+ },
+ "i am fine": {
+  "en": "i am fine",
+  "hi": "मैं ठीक हूँ",
+  "mr": "मी ठीक आहे"
+ },
+ "what is your name": {
+  "en": "what is your name",
+  "hi": "आपका नाम क्या है",
+  "mr": "तुमचे नाव काय आहे"
+ },
+ "nice to meet you": {
+  "en": "nice to meet you",
+  "hi": "आपसे मिलकर खुशी हुई",
+  "mr": "तुम्हाला भेटून आनंद झाला"
+ },
+ "my name": {
+  "en": "my name",
+  "hi": "मेरा नाम",
+  "mr": "माझे नाव"
+ },
+ "name": {
+  "en": "name",
+  "hi": "नाम",
+  "mr": "नाव"
+ },
+ "where": {
+  "en": "where",
+  "hi": "कहाँ",
+  "mr": "कुठे"
+ },
+ "what": {
+  "en": "what",
+  "hi": "क्या",
+  "mr": "काय"
+ },
+ "who": {
+  "en": "who",
+  "hi": "कौन",
+  "mr": "कोण"
+ },
+ "why": {
+  "en": "why",
+  "hi": "क्यों",
+  "mr": "का"
+ },
+ "when": {
+  "en": "when",
+  "hi": "कब",
+  "mr": "केव्हा"
+ },
+ "how": {
+  "en": "how",
+  "hi": "कैसे",
+  "mr": "कसे"
+ },
+ "i": {
+  "en": "i",
+  "hi": "मैं",
+  "mr": "मी"
+ },
+ "you": {
+  "en": "you",
+  "hi": "आप",
+  "mr": "तुम्ही"
+ },
+ "we": {
+  "en": "we",
+  "hi": "हम",
+  "mr": "आम्ही"
+ },
+ "they": {
+  "en": "they",
+  "hi": "वे",
+  "mr": "ते"
+ },
+ "he": {
+  "en": "he",
+  "hi": "वह",
+  "mr": "तो"
+ },
+ "she": {
+  "en": "she",
+  "hi": "वह",
+  "mr": "ती"
+ },
+ "am": {
+  "en": "am",
+  "hi": "हूँ",
+  "mr": "आहे"
+ },
+ "is": {
+  "en": "is",
+  "hi": "है",
+  "mr": "आहे"
+ },
+ "are": {
+  "en": "are",
+  "hi": "हैं",
+  "mr": "आहेत"
+ },
+ "love": {
+  "en": "love",
+  "hi": "प्यार",
+  "mr": "प्रेम"
+ },
+ "i love you": {
+  "en": "i love you",
+  "hi": "मुझे तुमसे प्यार है",
+  "mr": "माझे तुझ्यावर प्रेम आहे"
+ },
+ "family": {
+  "en": "family",
+  "hi": "परिवार",
+  "mr": "कुटुंब"
+ },
+ "mother": {
+  "en": "mother",
+  "hi": "माँ",
+  "mr": "आई"
+ },
+ "father": {
+  "en": "father",
+  "hi": "पिता",
+  "mr": "वडील"
+ },
+ "brother": {
+  "en": "brother",
+  "hi": "भाई",
+  "mr": "भाऊ"
+ },
+ "sister": {
+  "en": "sister",
+  "hi": "बहन",
+  "mr": "बहीण"
+ },
+ "friend": {
+  "en": "friend",
+  "hi": "दोस्त",
+  "mr": "मित्र"
+ },
+ "school": {
+  "en": "school",
+  "hi": "स्कूल",
+  "mr": "शाळा"
+ },
+ "college": {
+  "en": "college",
+  "hi": "कॉलेज",
+  "mr": "महाविद्यालय"
+ },
+ "home": {
+  "en": "home",
+  "hi": "घर",
+  "mr": "घर"
+ },
+ "work": {
+  "en": "work",
+  "hi": "काम",
+  "mr": "काम"
+ },
+ "doctor": {
+  "en": "doctor",
+  "hi": "डॉक्टर",
+  "mr": "डॉक्टर"
+ },
+ "hospital": {
+  "en": "hospital",
+  "hi": "अस्पताल",
+  "mr": "रुग्णालय"
+ },
+ "medicine": {
+  "en": "medicine",
+  "hi": "दवाई",
+  "mr": "औषध"
+ },
+ "emergency": {
+  "en": "emergency",
+  "hi": "आपातकाल",
+  "mr": "आणीबाणी"
+ },
+ "police": {
+  "en": "police",
+  "hi": "पुलिस",
+  "mr": "पोलीस"
+ },
+ "danger": {
+  "en": "danger",
+  "hi": "खतरा",
+  "mr": "धोका"
+ },
+ "stop": {
+  "en": "stop",
+  "hi": "रुको",
+  "mr": "थांबा"
+ },
+ "go": {
+  "en": "go",
+  "hi": "जाओ",
+  "mr": "जा"
+ },
+ "come": {
+  "en": "come",
+  "hi": "आओ",
+  "mr": "ये"
+ },
+ "wait": {
+  "en": "wait",
+  "hi": "ठहरो",
+  "mr": "थांबा"
+ },
+ "sleep": {
+  "en": "sleep",
+  "hi": "सोना",
+  "mr": "झोप"
+ },
+ "happy": {
+  "en": "happy",
+  "hi": "खुश",
+  "mr": "आनंदी"
+ },
+ "sad": {
+  "en": "sad",
+  "hi": "दुखी",
+  "mr": "दुःखी"
+ },
+ "angry": {
+  "en": "angry",
+  "hi": "गुस्सा",
+  "mr": "रागावलेला"
+ },
+ "hungry": {
+  "en": "hungry",
+  "hi": "भूखा",
+  "mr": "भुकेला"
+ },
+ "thirsty": {
+  "en": "thirsty",
+  "hi": "प्यासा",
+  "mr": "तहानलेला"
+ },
+ "pain": {
+  "en": "pain",
+  "hi": "दर्द",
+  "mr": "वेदना"
+ },
+ "toilet": {
+  "en": "toilet",
+  "hi": "शौचालय",
+  "mr": "शौचालय"
+ },
+ "money": {
+  "en": "money",
+  "hi": "पैसे",
+  "mr": "पैसे"
+ },
+ "phone": {
+  "en": "phone",
+  "hi": "फ़ोन",
+  "mr": "फोन"
+ },
+ "today": {
+  "en": "today",
+  "hi": "आज",
+  "mr": "आज"
+ },
+ "tomorrow": {
+  "en": "tomorrow",
+  "hi": "कल",
+  "mr": "उद्या"
+ },
+ "yesterday": {
+  "en": "yesterday",
+  "hi": "कल",
+  "mr": "काल"
+ },
+ "welcome": {
+  "en": "welcome",
+  "hi": "स्वागत है",
+  "mr": "स्वागत आहे"
+ },
+ "understand": {
+  "en": "understand",
+  "hi": "समझ",
+  "mr": "समजले"
+ },
+ "want": {
+  "en": "want",
+  "hi": "चाहिए",
+  "mr": "हवे"
+ },
+ "need": {
+  "en": "need",
+  "hi": "ज़रूरत",
+  "mr": "गरज"
+ },
+ "like": {
+  "en": "like",
+  "hi": "पसंद",
+  "mr": "आवडते"
+ },
+ "more": {
+  "en": "more",
+  "hi": "और",
+  "mr": "अजून"
+ },
+ "my": {
+  "en": "my",
+  "hi": "मेरा",
+  "mr": "माझा"
+ },
+ "i need help": {
+  "en": "i need help",
+  "hi": "मुझे मदद चाहिए",
+  "mr": "मला मदत हवी आहे"
+ },
+ "i am hungry": {
+  "en": "i am hungry",
+  "hi": "मुझे भूख लगी है",
+  "mr": "मला भूक लागली आहे"
+ },
+ "i am thirsty": {
+  "en": "i am thirsty",
+  "hi": "मुझे प्यास लगी है",
+  "mr": "मला तहान लागली आहे"
+ },
+ "call ambulance": {
+  "en": "call ambulance",
+  "hi": "एम्बुलेंस बुलाओ",
+  "mr": "रुग्णवाहिका बोलवा"
+ },
+ "call doctor": {
+  "en": "call doctor",
+  "hi": "डॉक्टर को बुलाओ",
+  "mr": "डॉक्टरांना बोलवा"
+ },
+ "call police": {
+  "en": "call police",
+  "hi": "पुलिस को बुलाओ",
+  "mr": "पोलिसांना बोलवा"
+ },
+ "sos": {
+  "en": "sos",
+  "hi": "आपातकाल! मुझे मदद चाहिए",
+  "mr": "आणीबाणी! मला मदत हवी आहे"
+ }
+}

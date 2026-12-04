@@ -1,0 +1,9 @@
+# Recommended: Python 3.10 or 3.11 (3.9-3.12 work)
+numpy<2
+opencv-contrib-python
+mediapipe==0.10.14        # must be a version that still ships mp.solutions
+tensorflow==2.16.1        # optional: if it fails to install, the app falls back to scikit-learn automatically
+scikit-learn
+matplotlib
+flask
+joblib
